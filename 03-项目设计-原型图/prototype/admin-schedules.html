@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>排班管理 - 管理后台</title>
+<style>
+:root {
+  --primary: #2563EB;
+  --primary-dark: #1D4ED8;
+  --primary-light: #DBEAFE;
+  --bg: #F8FAFC;
+  --white: #FFFFFF;
+  --text: #1E293B;
+  --text-secondary: #64748B;
+  --border: #E2E8F0;
+  --success: #10B981;
+  --warning: #F59E0B;
+  --danger: #EF4444;
+  --shadow: 0 1px 3px rgba(0,0,0,0.1);
+  --shadow-md: 0 4px 6px rgba(0,0,0,0.07);
+  --shadow-lg: 0 10px 15px rgba(0,0,0,0.1);
+  --radius: 8px;
+  --radius-lg: 12px;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Microsoft YaHei', 'PingFang SC', sans-serif; background: var(--bg); color: var(--text); min-height: 100vh; }
+a { color: var(--primary); text-decoration: none; }
+a:hover { text-decoration: underline; }
+button { cursor: pointer; border: none; outline: none; font-family: inherit; }
+input, select, textarea { font-family: inherit; outline: none; border: 1px solid var(--border); border-radius: var(--radius); padding: 8px 12px; font-size: 14px; transition: border-color 0.2s; }
+input:focus, select:focus, textarea:focus { border-color: var(--primary); box-shadow: 0 0 0 3px rgba(37,99,235,0.1); }
+.btn { display: inline-flex; align-items: center; justify-content: center; padding: 10px 20px; border-radius: var(--radius); font-size: 14px; font-weight: 500; transition: all 0.2s; gap: 6px; }
+.btn-primary { background: var(--primary); color: #fff; }
+.btn-primary:hover { background: var(--primary-dark); }
+.btn-outline { background: var(--white); color: var(--primary); border: 1px solid var(--primary); }
+.btn-outline:hover { background: var(--primary-light); }
+.btn-danger { background: var(--danger); color: #fff; }
+.btn-danger:hover { background: #DC2626; }
+.btn-warning { background: var(--warning); color: #fff; }
+.btn-warning:hover { background: #D97706; }
+.btn-sm { padding: 6px 14px; font-size: 13px; }
+.card { background: var(--white); border-radius: var(--radius-lg); box-shadow: var(--shadow); padding: 24px; }
+
+.layout { display: flex; min-height: 100vh; }
+.sidebar { width: 240px; background: linear-gradient(180deg, #0F172A 0%, #1E293B 100%); color: #fff; display: flex; flex-direction: column; flex-shrink: 0; }
+.sidebar-logo { padding: 24px 20px; font-size: 17px; font-weight: 700; border-bottom: 1px solid rgba(255,255,255,0.08); display: flex; align-items: center; gap: 10px; }
+.sidebar-menu { flex: 1; padding: 12px; display: flex; flex-direction: column; gap: 2px; }
+.admin-menu-item { display: flex; align-items: center; gap: 10px; padding: 12px 14px; color: rgba(255,255,255,0.65); font-size: 14px; transition: all 0.2s; text-decoration: none; border-radius: 8px; }
+.admin-menu-item:hover { background: rgba(255,255,255,0.08); color: #fff; text-decoration: none; }
+.main { flex: 1; display: flex; flex-direction: column; background: var(--bg); }
+.topbar { height: 60px; background: var(--white); border-bottom: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; padding: 0 28px; flex-shrink: 0; }
+.breadcrumb { font-size: 14px; color: var(--text-secondary); }
+.breadcrumb span { color: var(--text); font-weight: 500; }
+.topbar-right { display: flex; align-items: center; gap: 16px; }
+.admin-avatar { width: 34px; height: 34px; border-radius: 50%; background: var(--primary); display: flex; align-items: center; justify-content: center; color: #fff; font-size: 14px; font-weight: 600; }
+.content { flex: 1; padding: 24px 28px; overflow-y: auto; }
+.stat-cards { display: grid; grid-template-columns: repeat(4,1fr); gap: 16px; margin-bottom: 24px; }
+.stat-card { background: var(--white); border-radius: var(--radius-lg); padding: 20px 24px; box-shadow: var(--shadow); display: flex; align-items: center; gap: 16px; }
+.stat-icon { width: 48px; height: 48px; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 24px; }
+.stat-value { font-size: 26px; font-weight: 700; }
+.stat-label { font-size: 13px; color: var(--text-secondary); margin-top: 2px; }
+.table-card { background: var(--white); border-radius: var(--radius-lg); box-shadow: var(--shadow); }
+.table-card-header { padding: 18px 24px; border-bottom: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; }
+.table-card-header h3 { font-size: 16px; font-weight: 600; }
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+thead tr { background: var(--bg); }
+th { padding: 12px 16px; text-align: left; font-weight: 500; color: var(--text-secondary); font-size: 12px; text-transform: uppercase; }
+td { padding: 12px 16px; border-bottom: 1px solid var(--border); }
+.status-badge { padding: 3px 10px; border-radius: 20px; font-size: 12px; font-weight: 500; }
+.action-btns { display: flex; gap: 6px; }
+</style></head>
+<body>
+<div class="layout">
+  <div class="sidebar">
+    <div class="sidebar-logo"><span>⚙️</span> 管理后台</div>
+    <div class="sidebar-menu"><a href="admin-index.html" class="admin-menu-item"><span>📊</span> 首页概览</a><a href="admin-users.html" class="admin-menu-item"><span>👥</span> 用户管理</a><a href="admin-hospitals.html" class="admin-menu-item"><span>🏥</span> 医院管理</a><a href="#" class="admin-menu-item"><span>🩺</span> 科室管理</a><a href="admin-doctors.html" class="admin-menu-item"><span>👨‍⚕️</span> 医生管理</a><a href="admin-schedules.html" class="admin-menu-item" style="background:var(--primary);color:#fff;border-radius:8px;"><span>📅</span> 排班管理</a><a href="#" class="admin-menu-item"><span>📋</span> 挂号管理</a></div>
+  </div>
+  <div class="main">
+    <div class="topbar">
+      <div class="breadcrumb">首页 / <span>排班管理</span></div>
+      <div class="topbar-right">
+        <div class="admin-avatar">管</div>
+        <span style="font-size:13px;font-weight:500;">系统管理员</span>
+        <a href="login.html" class="btn btn-sm" style="background:var(--bg);color:var(--text-secondary);">退出</a>
+      </div>
+    </div>
+    <div class="content">
+<div class="table-card">
+  <div class="table-card-header">
+    <h3>排班列表</h3>
+    <div style="display:flex;gap:8px;align-items:center;">
+      <select style="width:160px;"><option value="">全部医院</option><option>北京市第一人民医院</option><option>协和医院</option></select>
+      <select style="width:130px;"><option value="">全部科室</option><option>内科</option><option>外科</option><option>儿科</option></select>
+      <select style="width:130px;"><option value="">全部医生</option><option>李医生</option><option>王医生</option></select>
+      <button class="btn btn-primary btn-sm" onclick="alert('添加排班\n\n选择医生 → 自动填充科室\n日期选择器\n时间段: ○上午 ○下午 ○全天\n自动计算号源数')">+ 添加排班</button>
+    </div>
+  </div>
+  <table>
+    <thead><tr><th>ID</th><th>医院</th><th>科室</th><th>医生</th><th>日期</th><th>时间段</th><th>总号源</th><th>剩余号源</th><th>状态</th><th>操作</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>北京市第一人民医院</td><td>内科</td><td>李医生</td><td>2024-06-15</td><td>上午</td><td>30</td><td><span style="color:var(--success);font-weight:600;">28</span></td><td><span class="status-badge" style="background:#D1FAE5;color:var(--success);">可预约</span></td><td class="action-btns"><button class="btn btn-sm" style="background:var(--primary-light);color:var(--primary);">编辑</button></td></tr>
+      <tr><td>2</td><td>北京市第一人民医院</td><td>内科</td><td>李医生</td><td>2024-06-15</td><td>下午</td><td>30</td><td><span style="color:var(--warning);font-weight:600;">3</span></td><td><span class="status-badge" style="background:#D1FAE5;color:var(--success);">可预约</span></td><td class="action-btns"><button class="btn btn-sm" style="background:var(--primary-light);color:var(--primary);">编辑</button></td></tr>
+      <tr><td>3</td><td>协和医院</td><td>外科</td><td>王医生</td><td>2024-06-15</td><td>全天</td><td>50</td><td><span style="color:var(--danger);font-weight:600;">0</span></td><td><span class="status-badge" style="background:#FEE2E2;color:var(--danger);">已约满</span></td><td class="action-btns"><button class="btn btn-sm" style="background:var(--primary-light);color:var(--primary);">编辑</button></td></tr>
+    </tbody>
+  </table>
+</div></div>
+  </div>
+</div>
+</body></html>

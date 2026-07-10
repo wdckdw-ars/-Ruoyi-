@@ -1,0 +1,9 @@
+E:\桌面\医院自助挂号系统\01-项目源码-后端\service-registration\src\main\java\com\example\serviceregistration\service\RegistrationService.java
+E:\桌面\医院自助挂号系统\01-项目源码-后端\service-registration\src\main\java\com\example\serviceregistration\RegistrationApplication.java
+E:\桌面\医院自助挂号系统\01-项目源码-后端\service-registration\src\main\java\com\example\serviceregistration\entity\RegistrationRecord.java
+E:\桌面\医院自助挂号系统\01-项目源码-后端\service-registration\src\main\java\com\example\serviceregistration\entity\RegistrationQueue.java
+E:\桌面\医院自助挂号系统\01-项目源码-后端\service-registration\src\main\java\com\example\serviceregistration\mapper\RegistrationRecordMapper.java
+E:\桌面\医院自助挂号系统\01-项目源码-后端\service-registration\src\main\java\com\example\serviceregistration\controller\RegistrationController.java
+E:\桌面\医院自助挂号系统\01-项目源码-后端\service-registration\src\main\java\com\example\serviceregistration\config\RestTemplateConfig.java
+E:\桌面\医院自助挂号系统\01-项目源码-后端\service-registration\src\main\java\com\example\serviceregistration\mapper\RegistrationQueueMapper.java
+E:\桌面\医院自助挂号系统\01-项目源码-后端\service-registration\src\main\java\com\example\serviceregistration\service\impl\RegistrationServiceImpl.java

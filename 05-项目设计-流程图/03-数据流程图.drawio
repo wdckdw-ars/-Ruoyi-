@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-06-14T00:00:00.000Z" agent="draw.io" version="24.0.0" type="device">
+  <diagram name="数据流程图" id="diagram-bhtjknon">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t3" value="医院自助挂号系统 - 数据流程图(DFD)" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=13;fontSize=20;fontStyle=1;fillColor=#F5F5F5;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="220" y="10" width="600" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="ext1" value="患者" style="shape=ext;rounded=0;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;fontSize=13;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="70" width="100" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="ext2" value="管理员" style="shape=ext;rounded=0;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;fontSize=13;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="840" y="70" width="100" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" value="用户认证" style="ellipse;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="180" y="80" width="110" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" value="科室查询" style="ellipse;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="320" y="80" width="110" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p3" value="医生查询" style="ellipse;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="460" y="80" width="110" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p4" value="排班查询" style="ellipse;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="600" y="80" width="110" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p5" value="挂号处理" style="ellipse;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="250" y="180" width="110" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p6" value="取消处理" style="ellipse;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="450" y="180" width="110" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="ds1" value="MySQL
+(sys_user)" style="shape=datastore;whiteSpace=wrap;html=1;fillColor=#F8CECC;strokeColor=#B85450;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="120" y="330" width="150" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ds2" value="MySQL
+(hospital_*)" style="shape=datastore;whiteSpace=wrap;html=1;fillColor=#F8CECC;strokeColor=#B85450;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="310" y="330" width="150" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ds3" value="MySQL
+(schedule/reg)" style="shape=datastore;whiteSpace=wrap;html=1;fillColor=#F8CECC;strokeColor=#B85450;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="500" y="330" width="150" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ds4" value="Redis
+(cache/slots)" style="shape=datastore;whiteSpace=wrap;html=1;fillColor=#F8CECC;strokeColor=#B85450;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="700" y="330" width="150" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="df1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;fontSize=11;" edge="1" parent="1" source="ext1" target="p1"" value="登录请求>
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="df2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;fontSize=11;" edge="1" parent="1" source="ext1" target="p2"" value="查看科室>
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="df3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;fontSize=11;" edge="1" parent="1" source="ext1" target="p3"" value="查看医生>
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="df4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;fontSize=11;" edge="1" parent="1" source="ext1" target="p4"" value="查看排班>
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="df5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;fontSize=11;" edge="1" parent="1" source="ext1" target="p5"" value="挂号请求>
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="df6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;fontSize=11;" edge="1" parent="1" source="ext1" target="p6"" value="取消请求>
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="df7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;fontSize=11;" edge="1" parent="1" source="ext2" target="p1"" value="管理登录>
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="df8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;fontSize=11;" edge="1" parent="1" source="ext2" target="p2"" value="管理科室>
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="df_p1_ds1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;fontSize=11;" edge="1" parent="1" source="p1" target="ds1"" value="认证/注册>
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="df_p2_ds2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;fontSize=11;" edge="1" parent="1" source="p2" target="ds2"" value="查询/写入>
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="df_p3_ds2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;fontSize=11;" edge="1" parent="1" source="p3" target="ds2"" value="查询/写入>
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="df_p4_ds3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;fontSize=11;" edge="1" parent="1" source="p4" target="ds3"" value="查询排班>
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="df_p4_ds4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;fontSize=11;" edge="1" parent="1" source="p4" target="ds4"" value="读取缓存>
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="df_p5_ds3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;fontSize=11;" edge="1" parent="1" source="p5" target="ds3"" value="创建记录>
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="df_p5_ds4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;fontSize=11;" edge="1" parent="1" source="p5" target="ds4"" value="号源锁定>
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="df_p6_ds3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;fontSize=11;" edge="1" parent="1" source="p6" target="ds3"" value="更新状态>
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="df_p6_ds4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;fontSize=11;" edge="1" parent="1" source="p6" target="ds4"" value="释放号源>
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="df_p1_e" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;fontSize=11;" edge="1" parent="1" source="p1" target="ext1"" value="认证结果>
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="df_p2_e" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;fontSize=11;" edge="1" parent="1" source="p2" target="ext1"" value="科室列表>
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="df_p5_e" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;fontSize=11;" edge="1" parent="1" source="p5" target="ext1"" value="挂号结果>
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lg3t" value="图例:" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=13;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="30" y="420" width="50" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="lgg1" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="30" y="450" width="40" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="lgg1t" value="处理过程" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=13;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="80" y="450" width="70" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="lgg2" value="实体" style="shape=ext;rounded=0;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;fontSize=13;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="160" y="450" width="50" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="lgg2t" value="外部实体" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=13;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="220" y="450" width="70" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="lgg3" value="DS" style="shape=datastore;whiteSpace=wrap;html=1;fillColor=#F8CECC;strokeColor=#B85450;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="300" y="450" width="50" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="lgg3t" value="数据存储" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=13;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="360" y="450" width="70" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="lgg4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;fontSize=11;" edge="1" parent="1" source="lgg2" target="lgg1"" value="数据流>
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p \"e:\\\\桌面\\\\医院自助挂号系统\\\\00-项目源码-前端\\\\src\\\\components\")",
+      "Bash(npx vite *)",
+      "Bash(mvn compile *)"
+    ],
+    "additionalDirectories": [
+      "e:\\桌面\\医院自助挂号系统\\00-项目源码-前端\\src"
+    ]
+  }
+}

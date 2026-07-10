@@ -1,0 +1,10 @@
+com\example\serviceregistration\entity\RegistrationRecord.class
+com\example\serviceregistration\service\impl\RegistrationServiceImpl$1.class
+com\example\serviceregistration\RegistrationApplication.class
+com\example\serviceregistration\service\impl\RegistrationServiceImpl.class
+com\example\serviceregistration\mapper\RegistrationRecordMapper.class
+com\example\serviceregistration\entity\RegistrationQueue.class
+com\example\serviceregistration\config\RestTemplateConfig.class
+com\example\serviceregistration\mapper\RegistrationQueueMapper.class
+com\example\serviceregistration\service\RegistrationService.class
+com\example\serviceregistration\controller\RegistrationController.class

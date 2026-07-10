@@ -1,0 +1,327 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-06-14T00:00:00.000Z" agent="draw.io" version="24.0.0" type="device">
+  <diagram name="ER图" id="er-diagram">
+    <mxGraphModel dx="1400" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <!-- 标题 -->
+        <mxCell id="title" value="医院自助挂号系统 - ER实体关系图" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=20;fontStyle=1;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="200" y="12" width="800" height="40" as="geometry" />
+        </mxCell>
+        <!-- 图例 -->
+        <mxCell id="legend_box" value="图例" style="swimlane;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#666666;fontSize=12;fontStyle=1;startSize=28;swimlaneFillColor=#FAFAFA;rounded=1;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="870" width="200" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="legend_pk" value="🔑 PRIMARY KEY / UNIQUE" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=10;" vertex="1" parent="legend_box">
+          <mxGeometry y="28" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="legend_fk" value="🔗 FOREIGN KEY" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=10;" vertex="1" parent="legend_box">
+          <mxGeometry y="50" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="legend_rel" value="1:N  一对多关系" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontSize=10;" vertex="1" parent="legend_box">
+          <mxGeometry y="72" width="200" height="22" as="geometry" />
+        </mxCell>
+<mxCell id="t_user" value="sys_user (用户表)" style="swimlane;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=13;fontStyle=1;startSize=32;swimlaneFillColor=#F0F4FF;rounded=1;arcSize=8;" vertex="1" parent="1">
+    <mxGeometry x="40" y="70" width="280" height="370" as="geometry" />
+  </mxCell>
+<mxCell id="t_user_r0" value="🔑 id BIGINT PK" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_user">
+          <mxGeometry y="32" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_user_r1" value="🔑 username VARCHAR(50) UK" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_user">
+          <mxGeometry y="58" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_user_r2" value="   password VARCHAR(255)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_user">
+          <mxGeometry y="84" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_user_r3" value="   real_name VARCHAR(50)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_user">
+          <mxGeometry y="110" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_user_r4" value="   phone VARCHAR(20)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_user">
+          <mxGeometry y="136" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_user_r5" value="   email VARCHAR(100)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_user">
+          <mxGeometry y="162" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_user_r6" value="   id_card VARCHAR(18)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_user">
+          <mxGeometry y="188" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_user_r7" value="   address VARCHAR(255)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_user">
+          <mxGeometry y="214" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_user_r8" value="   status INT" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_user">
+          <mxGeometry y="240" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_user_r9" value="   user_type VARCHAR(20)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_user">
+          <mxGeometry y="266" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_user_r10" value="   created_time DATETIME" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_user">
+          <mxGeometry y="292" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_user_r11" value="   updated_time DATETIME" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_user">
+          <mxGeometry y="318" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_user_r12" value="   deleted INT" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_user">
+          <mxGeometry y="344" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_role" value="sys_role (角色表)" style="swimlane;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;fontSize=13;fontStyle=1;startSize=32;swimlaneFillColor=#F3EAF7;rounded=1;arcSize=8;" vertex="1" parent="1">
+    <mxGeometry x="40" y="468" width="280" height="214" as="geometry" />
+  </mxCell>
+<mxCell id="t_role_r0" value="🔑 id BIGINT PK" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_role">
+          <mxGeometry y="32" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_role_r1" value="🔑 role_name VARCHAR(50) UK" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_role">
+          <mxGeometry y="58" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_role_r2" value="🔑 role_code VARCHAR(50) UK" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_role">
+          <mxGeometry y="84" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_role_r3" value="   description VARCHAR(255)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_role">
+          <mxGeometry y="110" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_role_r4" value="   created_time DATETIME" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_role">
+          <mxGeometry y="136" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_role_r5" value="   updated_time DATETIME" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_role">
+          <mxGeometry y="162" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_role_r6" value="   deleted INT" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_role">
+          <mxGeometry y="188" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_user_role" value="sys_user_role (用户角色关联表)" style="swimlane;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=13;fontStyle=1;startSize=32;swimlaneFillColor=#FFF9E6;rounded=1;arcSize=8;" vertex="1" parent="1">
+    <mxGeometry x="40" y="710" width="280" height="110" as="geometry" />
+  </mxCell>
+<mxCell id="t_user_role_r0" value="🔑 id BIGINT PK" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_user_role">
+          <mxGeometry y="32" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_user_role_r1" value="🔗 user_id BIGINT FK" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_user_role">
+          <mxGeometry y="58" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_user_role_r2" value="🔗 role_id BIGINT FK" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_user_role">
+          <mxGeometry y="84" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_hospital" value="hospital_info (医院表)" style="swimlane;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=13;fontStyle=1;startSize=32;swimlaneFillColor=#EAF7EA;rounded=1;arcSize=8;" vertex="1" parent="1">
+    <mxGeometry x="380" y="70" width="280" height="318" as="geometry" />
+  </mxCell>
+<mxCell id="t_hospital_r0" value="🔑 id BIGINT PK" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_hospital">
+          <mxGeometry y="32" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_hospital_r1" value="   hospital_name VARCHAR(100)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_hospital">
+          <mxGeometry y="58" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_hospital_r2" value="   address VARCHAR(255)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_hospital">
+          <mxGeometry y="84" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_hospital_r3" value="   phone VARCHAR(20)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_hospital">
+          <mxGeometry y="110" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_hospital_r4" value="   description VARCHAR(1000)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_hospital">
+          <mxGeometry y="136" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_hospital_r5" value="   hospital_level VARCHAR(50)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_hospital">
+          <mxGeometry y="162" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_hospital_r6" value="   region VARCHAR(100)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_hospital">
+          <mxGeometry y="188" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_hospital_r7" value="   status INT" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_hospital">
+          <mxGeometry y="214" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_hospital_r8" value="   created_time DATETIME" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_hospital">
+          <mxGeometry y="240" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_hospital_r9" value="   updated_time DATETIME" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_hospital">
+          <mxGeometry y="266" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_hospital_r10" value="   deleted INT" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_hospital">
+          <mxGeometry y="292" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_dept" value="hospital_department (科室表)" style="swimlane;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=13;fontStyle=1;startSize=32;swimlaneFillColor=#F0F4FF;rounded=1;arcSize=8;" vertex="1" parent="1">
+    <mxGeometry x="380" y="416" width="280" height="214" as="geometry" />
+  </mxCell>
+<mxCell id="t_dept_r0" value="🔑 id BIGINT PK" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_dept">
+          <mxGeometry y="32" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_dept_r1" value="🔑 department_name VARCHAR(100) UK" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_dept">
+          <mxGeometry y="58" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_dept_r2" value="   description VARCHAR(500)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_dept">
+          <mxGeometry y="84" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_dept_r3" value="   status INT" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_dept">
+          <mxGeometry y="110" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_dept_r4" value="   created_time DATETIME" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_dept">
+          <mxGeometry y="136" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_dept_r5" value="   updated_time DATETIME" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_dept">
+          <mxGeometry y="162" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_dept_r6" value="   deleted INT" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_dept">
+          <mxGeometry y="188" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_dept_link" value="hospital_dept_link (医院科室关联表)" style="swimlane;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=13;fontStyle=1;startSize=32;swimlaneFillColor=#FFF9E6;rounded=1;arcSize=8;" vertex="1" parent="1">
+    <mxGeometry x="380" y="658" width="280" height="110" as="geometry" />
+  </mxCell>
+<mxCell id="t_dept_link_r0" value="🔑 id BIGINT PK" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_dept_link">
+          <mxGeometry y="32" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_dept_link_r1" value="🔗 hospital_id BIGINT FK" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_dept_link">
+          <mxGeometry y="58" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_dept_link_r2" value="🔗 department_id BIGINT FK" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_dept_link">
+          <mxGeometry y="84" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_doctor" value="hospital_doctor (医生表)" style="swimlane;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=13;fontStyle=1;startSize=32;swimlaneFillColor=#EAF7EA;rounded=1;arcSize=8;" vertex="1" parent="1">
+    <mxGeometry x="380" y="796" width="280" height="318" as="geometry" />
+  </mxCell>
+<mxCell id="t_doctor_r0" value="🔑 id BIGINT PK" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_doctor">
+          <mxGeometry y="32" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_doctor_r1" value="🔗 hospital_id BIGINT FK" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_doctor">
+          <mxGeometry y="58" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_doctor_r2" value="🔗 department_id BIGINT FK" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_doctor">
+          <mxGeometry y="84" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_doctor_r3" value="   doctor_name VARCHAR(50)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_doctor">
+          <mxGeometry y="110" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_doctor_r4" value="   title VARCHAR(50)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_doctor">
+          <mxGeometry y="136" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_doctor_r5" value="   phone VARCHAR(20)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_doctor">
+          <mxGeometry y="162" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_doctor_r6" value="   description VARCHAR(500)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_doctor">
+          <mxGeometry y="188" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_doctor_r7" value="   status INT" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_doctor">
+          <mxGeometry y="214" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_doctor_r8" value="   created_time DATETIME" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_doctor">
+          <mxGeometry y="240" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_doctor_r9" value="   updated_time DATETIME" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_doctor">
+          <mxGeometry y="266" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_doctor_r10" value="   deleted INT" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_doctor">
+          <mxGeometry y="292" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_schedule" value="schedule_info (排班表)" style="swimlane;whiteSpace=wrap;html=1;fillColor=#F8CECC;strokeColor=#B85450;fontSize=13;fontStyle=1;startSize=32;swimlaneFillColor=#FFF0F0;rounded=1;arcSize=8;" vertex="1" parent="1">
+    <mxGeometry x="750" y="70" width="280" height="370" as="geometry" />
+  </mxCell>
+<mxCell id="t_schedule_r0" value="🔑 id BIGINT PK" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_schedule">
+          <mxGeometry y="32" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_schedule_r1" value="🔗 hospital_id BIGINT FK" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_schedule">
+          <mxGeometry y="58" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_schedule_r2" value="🔗 doctor_id BIGINT FK" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_schedule">
+          <mxGeometry y="84" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_schedule_r3" value="🔗 department_id BIGINT FK" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_schedule">
+          <mxGeometry y="110" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_schedule_r4" value="   schedule_date DATE" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_schedule">
+          <mxGeometry y="136" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_schedule_r5" value="   start_time TIME" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_schedule">
+          <mxGeometry y="162" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_schedule_r6" value="   end_time TIME" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_schedule">
+          <mxGeometry y="188" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_schedule_r7" value="   total_slots INT" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_schedule">
+          <mxGeometry y="214" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_schedule_r8" value="   available_slots INT" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_schedule">
+          <mxGeometry y="240" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_schedule_r9" value="   status INT" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_schedule">
+          <mxGeometry y="266" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_schedule_r10" value="   created_time DATETIME" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_schedule">
+          <mxGeometry y="292" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_schedule_r11" value="   updated_time DATETIME" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_schedule">
+          <mxGeometry y="318" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_schedule_r12" value="   deleted INT" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_schedule">
+          <mxGeometry y="344" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_reg" value="registration_record (挂号记录表)" style="swimlane;whiteSpace=wrap;html=1;fillColor=#F8CECC;strokeColor=#B85450;fontSize=13;fontStyle=1;startSize=32;swimlaneFillColor=#FFF0F0;rounded=1;arcSize=8;" vertex="1" parent="1">
+    <mxGeometry x="750" y="468" width="280" height="370" as="geometry" />
+  </mxCell>
+<mxCell id="t_reg_r0" value="🔑 id BIGINT PK" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_reg">
+          <mxGeometry y="32" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_reg_r1" value="🔗 user_id BIGINT FK" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_reg">
+          <mxGeometry y="58" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_reg_r2" value="🔗 schedule_id BIGINT FK" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_reg">
+          <mxGeometry y="84" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_reg_r3" value="🔗 hospital_id BIGINT FK" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_reg">
+          <mxGeometry y="110" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_reg_r4" value="🔗 doctor_id BIGINT FK" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_reg">
+          <mxGeometry y="136" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_reg_r5" value="🔗 department_id BIGINT FK" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_reg">
+          <mxGeometry y="162" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_reg_r6" value="   registration_time DATETIME" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_reg">
+          <mxGeometry y="188" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_reg_r7" value="   status INT" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_reg">
+          <mxGeometry y="214" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_reg_r8" value="   serial_number INT" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_reg">
+          <mxGeometry y="240" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_reg_r9" value="   time_slot VARCHAR(50)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_reg">
+          <mxGeometry y="266" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_reg_r10" value="   created_time DATETIME" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_reg">
+          <mxGeometry y="292" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_reg_r11" value="   updated_time DATETIME" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_reg">
+          <mxGeometry y="318" width="280" height="26" as="geometry" />
+        </mxCell>
+<mxCell id="t_reg_r12" value="   deleted INT" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;fontSize=11;" vertex="1" parent="t_reg">
+          <mxGeometry y="344" width="280" height="26" as="geometry" />
+        </mxCell>
+
+<mxCell id="conn_1" value="1:N" style="edgeStyle=entityRelationEdgeStyle;fontSize=11;html=1;endArrow=ERzeroToMany;startArrow=ERone;exitX=0.5;exitY=1;entryX=0.3;entryY=0;strokeColor=#666666;rounded=1;" edge="1" parent="1" source="t_user" target="t_user_role">
+    <mxGeometry relative="1" as="geometry" />
+  </mxCell>
+<mxCell id="conn_2" value="1:N" style="edgeStyle=entityRelationEdgeStyle;fontSize=11;html=1;endArrow=ERzeroToMany;startArrow=ERone;exitX=0.5;exitY=1;entryX=0.7;entryY=0;strokeColor=#666666;rounded=1;" edge="1" parent="1" source="t_role" target="t_user_role">
+    <mxGeometry relative="1" as="geometry" />
+  </mxCell>
+<mxCell id="conn_3" value="1:N" style="edgeStyle=entityRelationEdgeStyle;fontSize=11;html=1;endArrow=ERzeroToMany;startArrow=ERone;exitX=1;exitY=0.5;entryX=0;entryY=0.3;strokeColor=#666666;rounded=1;" edge="1" parent="1" source="t_hospital" target="t_dept_link">
+    <mxGeometry relative="1" as="geometry" />
+  </mxCell>
+<mxCell id="conn_4" value="1:N" style="edgeStyle=entityRelationEdgeStyle;fontSize=11;html=1;endArrow=ERzeroToMany;startArrow=ERone;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#666666;rounded=1;" edge="1" parent="1" source="t_dept" target="t_dept_link">
+    <mxGeometry relative="1" as="geometry" />
+  </mxCell>
+<mxCell id="conn_5" value="1:N" style="edgeStyle=entityRelationEdgeStyle;fontSize=11;html=1;endArrow=ERzeroToMany;startArrow=ERone;exitX=1;exitY=0.5;entryX=0;entryY=0.3;strokeColor=#666666;rounded=1;" edge="1" parent="1" source="t_dept" target="t_doctor">
+    <mxGeometry relative="1" as="geometry" />
+  </mxCell>
+<mxCell id="conn_6" value="1:N" style="edgeStyle=entityRelationEdgeStyle;fontSize=11;html=1;endArrow=ERzeroToMany;startArrow=ERone;exitX=0.5;exitY=1;entryX=0.3;entryY=0;strokeColor=#666666;rounded=1;" edge="1" parent="1" source="t_hospital" target="t_doctor">
+    <mxGeometry relative="1" as="geometry" />
+  </mxCell>
+<mxCell id="conn_7" value="1:N" style="edgeStyle=entityRelationEdgeStyle;fontSize=11;html=1;endArrow=ERzeroToMany;startArrow=ERone;exitX=1;exitY=0.5;entryX=0;entryY=0.2;strokeColor=#666666;rounded=1;" edge="1" parent="1" source="t_doctor" target="t_schedule">
+    <mxGeometry relative="1" as="geometry" />
+  </mxCell>
+<mxCell id="conn_8" value="1:N" style="edgeStyle=entityRelationEdgeStyle;fontSize=11;html=1;endArrow=ERzeroToMany;startArrow=ERone;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#666666;rounded=1;" edge="1" parent="1" source="t_schedule" target="t_reg">
+    <mxGeometry relative="1" as="geometry" />
+  </mxCell>
+<mxCell id="conn_9" value="1:N" style="edgeStyle=entityRelationEdgeStyle;fontSize=11;html=1;endArrow=ERzeroToMany;startArrow=ERone;exitX=1;exitY=0.85;entryX=0;entryY=0.5;strokeColor=#666666;rounded=1;" edge="1" parent="1" source="t_user" target="t_reg">
+    <mxGeometry relative="1" as="geometry" />
+  </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

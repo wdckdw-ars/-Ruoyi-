@@ -1,0 +1,15 @@
+com\example\servicehospital\service\impl\HospitalServiceImpl.class
+com\example\servicehospital\entity\Department.class
+com\example\servicehospital\entity\Hospital.class
+com\example\servicehospital\service\impl\DepartmentServiceImpl.class
+com\example\servicehospital\mapper\DoctorMapper.class
+com\example\servicehospital\service\DoctorService.class
+com\example\servicehospital\entity\Doctor.class
+com\example\servicehospital\mapper\HospitalMapper.class
+com\example\servicehospital\controller\HospitalInfoController.class
+com\example\servicehospital\service\impl\DoctorServiceImpl.class
+com\example\servicehospital\controller\HospitalController.class
+com\example\servicehospital\HospitalApplication.class
+com\example\servicehospital\service\HospitalService.class
+com\example\servicehospital\mapper\DepartmentMapper.class
+com\example\servicehospital\service\DepartmentService.class
